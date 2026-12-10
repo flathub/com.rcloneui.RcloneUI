@@ -31,8 +31,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/rclone-ui/rclone-ui.git
-        tag: v3.7.6
-        commit: 6917d01fb088b24bc5eee170c32d04ab39c8c938
+        tag: v4.0.0
+        commit: c8ff6aad0de5c3f833077d5fc5ef06fe6d80a8fe
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
